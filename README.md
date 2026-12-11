@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sabesonk&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Agents%20%7C%20NLP%20%7C%20Developer%20Tooling&descAlignY=52&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sabesonk&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Agents%20%7C%20RAG%20Platforms%20%7C%20Intelligent%20Automation&descAlignY=52&descSize=18" width="100%"/>
 
 <!-- TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Software+Engineer+%40+Codegen;AI+Agent+%26+NLP+Builder;Open+Source+Contributor" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Software+Engineer+%40+AI3X+Technologies;1200%2B+Contributions+This+Year;Building+the+Orion+Platform" alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,48 +14,98 @@
 
 ## About Me
 
-Software Engineer at [**Codegen, Inc.**](https://github.com/codegen-sh) — an enterprise dev tools company empowering teams to transform and maintain large-scale codebases. I build AI agents, NLP pipelines, and intelligent automation tools that bridge language models with real-world applications.
+Software Engineer at [**AI3X Technologies**](https://github.com/AI3XTechnologies) — building intelligent enterprise platforms powered by AI agents, RAG pipelines, and multi-agent orchestration. Core contributor to the **Orion Platform** ecosystem with **1,100+ commits** across the stack.
 
 ---
 
-## Organization — Codegen, Inc.
+## What I've Built at AI3X Technologies
 
-> *Codegen empowers teams to transform and maintain large-scale codebases.*
+### Orion Platform — Core Infrastructure *(719 commits)*
 
-Key projects I contribute to at **[@codegen-sh](https://github.com/codegen-sh)**:
+The backbone of the Orion ecosystem — the platform kernel, extension system, and Helm charts.
 
-| Project | Description | Stars | Language |
-|---------|-------------|:-----:|----------|
-| [codegen](https://github.com/codegen-sh/codegen) | Python wrapper for the Codegen API — run code agents at scale | ⭐ 518 | Python |
-| [graph-sitter](https://github.com/codegen-sh/graph-sitter) | Scriptable interface to a powerful, multi-lingual language server | ⭐ 43 | Python |
-| [deep-research](https://github.com/codegen-sh/deep-research) | Codebase exploration with AI research agents | ⭐ 21 | TypeScript |
-| [pink](https://github.com/codegen-sh/pink) | Multi-language static analysis engine using tree-sitter | ⭐ 8 | Rust |
-| [codebase-analytics](https://github.com/codegen-sh/codebase-analytics) | Analytics for codebase maintainability and complexity | ⭐ 5 | TypeScript |
-| [codegen-ide](https://github.com/codegen-sh/codegen-ide) | VSCode Extension for Codegen | — | TypeScript |
-| [codegen-examples](https://github.com/codegen-sh/codegen-examples) | Examples using the Codegen SDK | ⭐ 8 | — |
-| [forensic-analysis](https://github.com/codegen-sh/forensic-analysis) | Codebase forensic analysis tooling | ⭐ 1 | Python |
-| [grainchain](https://github.com/codegen-sh/grainchain) | Langchain for sandboxes | ⭐ 2 | Python |
-| [claude-code-sdk-python](https://github.com/codegen-sh/claude-code-sdk-python) | Claude Code SDK for Python | — | Python |
+- Architected the **Orion Xtend** extension kernel and container image pipeline
+- Built **end-to-end journey testing** framework for the full platform stack
+- Implemented **pathway enhancement** merge specs and analysis tooling
+- Developed **BRM (Business Rule Management)** integration — rule evaluation, simulation, and group-level rule reading
+- Authored **MCP SDK 2.x** migration and mock MCP server infrastructure
+- Maintained platform wiki, merge documentation, and release upgrade guides
 
 ---
 
-## My Projects
+### Orion Agent Registry *(197 commits)*
 
-| Project | Description | Role | Status |
-|---------|-------------|------|--------|
-| [agent_protocol](https://github.com/Sabesonk/agent_protocol) | Standardized protocol for AI agent communication | Owner | 🟢 Active |
-| [demo-video-studio](https://github.com/Sabesonk/demo-video-studio) | Generate product demo videos from codebase | Owner | 🟢 Active |
-| [test-vision-rag](https://github.com/Sabesonk/test-vision-rag) | Vision-based RAG system for document understanding | Owner | 🟢 Active |
-| [doc-agent](https://github.com/Sabesonk/doc-agent) | AI-powered documentation agent | Owner | 🟡 In Progress |
+The central registry for managing, configuring, and deploying AI agents across the platform.
 
-### Open Source Contributions
+- Built the **agent registration and lifecycle management** system
+- Implemented **NIC-parity fallback** logic for mock and production modes
+- Developed production Docker Compose deployment configuration
+- Authored comprehensive **CRIB demo documentation** and agent process guides
 
-| Project | What It Does | My Contribution |
-|---------|-------------|-----------------|
-| [cognee](https://github.com/Sabesonk/cognee) | Knowledge engine for AI agent memory | Contributor |
-| [langextract](https://github.com/Sabesonk/langextract) | Structured info extraction from text using LLMs | Contributor |
-| [nanobot-process-automation](https://github.com/Sabesonk/nanobot-process-automation) | Ultra-lightweight process automation | Contributor |
-| [pke](https://github.com/Sabesonk/pke) | Python keyphrase extraction module | Contributor |
+---
+
+### Orion Deep Agent — Observability & Analysis *(91 commits)*
+
+An observability and deep-analysis agent powered by LangGraph.
+
+- Designed and implemented **ERCA (Enterprise Root Cause Analysis)** agent using **LangGraph StateGraph** with 6 interconnected nodes
+- Built the **critic agent** node — adversarial deep-agent pass for analysis validation
+- Implemented **self-consistency node** — N-run majority voting for reliable outputs
+- Created **safety checks** node with deterministic guardrails
+- Integrated **LiteLLM** provider with async PostgreSQL checkpointing
+- Revamped the full **ERCA frontend UI**
+
+---
+
+### Orion Agent Hive v2 — Multi-Agent Orchestration *(54 commits)*
+
+The next-gen multi-agent orchestration platform with a visual composer.
+
+- Built the **Visual Agent Composer** using ReactFlow — orchestrator + subagent cards with MCP integration
+- Implemented **per-agent graph visualization** with live topology from `/graph?xray=1`
+- Created **Agent Test/Chat Surface** with SSE streaming, HITL interrupt/resume, and cancel flows
+- Developed **Runs Monitor & Run Detail** — cross-thread run list with live SSE re-join
+- Built **Threads List & Checkpoint Time-Travel** — searchable thread list with read-only checkpoint inspection
+- Delivered **Store browser**, **Schedules/Crons**, and **Cost & Usage** modules
+
+---
+
+### Orion Voice Interaction Demo *(27 commits)*
+
+Real-time voice interaction system with AI agent integration.
+
+- Ported the voice client from **vanilla TypeScript to React**
+- Integrated **LiveKit** for real-time audio via Docker Compose profiles
+- Added **Gemini's full 30-voice set** with latency optimization
+- Implemented **AI3X brand mark** with animated nebula background
+- Built **verify-voice** diagnostic tool for debugging audio pipeline layers
+- Integrated with **Agent Hive** and built the **Orion persona prompt**
+
+---
+
+### Other Contributions
+
+| Project | What I Did | Commits |
+|---------|-----------|:-------:|
+| **Vision RAG** | Built the vision RAG engine — ingestion, retrieval, and agent over visually rich documents | 2 |
+| **Disney MCP** | Implemented 5 mock MCP servers, synthetic estate, triage agent config, and E2E tests | 7 |
+| **HNB LOS Data Seeder** | Created schema and finalized datasets for loan origination system | 4 |
+| **Loan Process Simulation** | Built loan process simulation workflows | 2 |
+
+---
+
+## Contribution Summary
+
+<div align="center">
+
+| Metric | Count |
+|--------|:-----:|
+| **Total Contributions (2026)** | 1,251 |
+| **Commits Across AI3X Repos** | 1,100+ |
+| **Repositories Contributed To** | 9 |
+| **Pull Requests** | Multiple cross-repo |
+
+</div>
 
 ---
 
@@ -72,7 +122,7 @@ Key projects I contribute to at **[@codegen-sh](https://github.com/codegen-sh)**
 
 ---
 
-## Contributions & Impact
+## Activity
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sabesonk&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ff6e40&area=true&area_color=58a6ff" width="95%" alt="Contribution Graph"/>
@@ -89,53 +139,53 @@ Key projects I contribute to at **[@codegen-sh](https://github.com/codegen-sh)**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**AI / ML / NLP**
+**AI / ML / Agents**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-000000?style=for-the-badge&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_Protocol-58a6ff?style=for-the-badge&logoColor=white)
 
-**Tools & Infrastructure**
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![ReactFlow](https://img.shields.io/badge/ReactFlow-FF0072?style=for-the-badge&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Infrastructure**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![LiveKit](https://img.shields.io/badge/LiveKit-000000?style=for-the-badge&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
 ---
 
-## Pinned Repositories
+## Personal Projects & Open Source
 
-<div align="center">
-  <a href="https://github.com/Sabesonk/agent_protocol">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sabesonk&repo=agent_protocol&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="agent_protocol"/>
-  </a>
-  <a href="https://github.com/Sabesonk/demo-video-studio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sabesonk&repo=demo-video-studio&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="demo-video-studio"/>
-  </a>
-</div>
-<div align="center">
-  <a href="https://github.com/Sabesonk/test-vision-rag">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sabesonk&repo=test-vision-rag&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="test-vision-rag"/>
-  </a>
-  <a href="https://github.com/Sabesonk/doc-agent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Sabesonk&repo=doc-agent&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="doc-agent"/>
-  </a>
-</div>
+| Project | Description | Role |
+|---------|-------------|------|
+| [agent_protocol](https://github.com/Sabesonk/agent_protocol) | Standardized protocol for AI agent communication | Owner |
+| [demo-video-studio](https://github.com/Sabesonk/demo-video-studio) | Generate product demo videos from codebase | Owner |
+| [test-vision-rag](https://github.com/Sabesonk/test-vision-rag) | Vision-based RAG for document understanding | Owner |
+| [doc-agent](https://github.com/Sabesonk/doc-agent) | AI-powered documentation agent | Owner |
+| [cognee](https://github.com/Sabesonk/cognee) | Knowledge engine for AI agent memory | Contributor |
+| [langextract](https://github.com/Sabesonk/langextract) | Structured info extraction from text using LLMs | Contributor |
+| [pke](https://github.com/Sabesonk/pke) | Python keyphrase extraction module | Contributor |
 
 ---
 
 <div align="center">
-
-### Let's Connect
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabesonk)
-[![Codegen](https://img.shields.io/badge/Codegen-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/codegen-sh)
+[![AI3X Technologies](https://img.shields.io/badge/AI3X_Technologies-58a6ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AI3XTechnologies)
 
 </div>
 
