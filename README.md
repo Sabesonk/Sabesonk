@@ -3,9 +3,8 @@
 <!-- BANNER -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sabesonk&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20Agents%20%7C%20RAG%20Platforms%20%7C%20Intelligent%20Automation&descAlignY=52&descSize=18" width="100%"/>
 
-<!-- TYPING SVG -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Software+Engineer+%40+AI3X+Technologies;1200%2B+Contributions+This+Year;Building+the+Orion+Platform" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Software+Engineer+%40+AI3X+Technologies;Building+the+Orion+Platform" alt="Typing SVG" />
 </a>
 
 </div>
@@ -14,98 +13,51 @@
 
 ## About Me
 
-Software Engineer at [**AI3X Technologies**](https://github.com/AI3XTechnologies) — building intelligent enterprise platforms powered by AI agents, RAG pipelines, and multi-agent orchestration. Core contributor to the **Orion Platform** ecosystem with **1,100+ commits** across the stack.
+Software Engineer at [**AI3X Technologies**](https://github.com/AI3XTechnologies). I design and build enterprise AI systems — multi-agent orchestration, RAG pipelines, voice interfaces, and the platform infrastructure underneath them. Everything I work on lives inside the **Orion Platform**, an enterprise AI ecosystem that lets organizations deploy, manage, and observe intelligent agents at scale.
 
 ---
 
-## What I've Built at AI3X Technologies
+## What I've Built
 
-### Orion Platform — Core Infrastructure *(719 commits)*
+### A Multi-Agent Orchestration Engine
 
-The backbone of the Orion ecosystem — the platform kernel, extension system, and Helm charts.
-
-- Architected the **Orion Xtend** extension kernel and container image pipeline
-- Built **end-to-end journey testing** framework for the full platform stack
-- Implemented **pathway enhancement** merge specs and analysis tooling
-- Developed **BRM (Business Rule Management)** integration — rule evaluation, simulation, and group-level rule reading
-- Authored **MCP SDK 2.x** migration and mock MCP server infrastructure
-- Maintained platform wiki, merge documentation, and release upgrade guides
+Designed and built the second generation of the Orion Agent Hive — a platform where enterprise teams compose, deploy, and monitor AI agent workflows visually. I created a **drag-and-drop agent composer** using ReactFlow where users wire together orchestrator agents, subagents, and MCP tool servers into executable graphs. The system supports **live graph visualization** that renders an agent's real topology at runtime, **SSE-streamed chat** with human-in-the-loop interrupt and resume, **checkpoint time-travel** so operators can inspect any point in an agent's execution, and a **runs monitor** that tracks agent runs across threads with live reconnection. I also built the scheduling, cost tracking, and agent store modules around it.
 
 ---
 
-### Orion Agent Registry *(197 commits)*
+### An Enterprise Root Cause Analysis Agent
 
-The central registry for managing, configuring, and deploying AI agents across the platform.
-
-- Built the **agent registration and lifecycle management** system
-- Implemented **NIC-parity fallback** logic for mock and production modes
-- Developed production Docker Compose deployment configuration
-- Authored comprehensive **CRIB demo documentation** and agent process guides
+Architected and implemented **ERCA** — an agentic system for automated root cause analysis on enterprise data. Built on **LangGraph**, it runs as a 6-node state graph where each node is a specialized reasoning step: a **data gathering** pass, an **analysis engine**, a **self-consistency layer** that runs N parallel inferences and takes majority vote to suppress hallucinations, an **adversarial critic agent** that challenges every conclusion before it ships, **deterministic safety guardrails**, and a **report generator** that persists findings to both a database and a vector store. The whole system checkpoints asynchronously to PostgreSQL so runs are resumable, and I wired it to **LiteLLM** so it can swap between model providers without code changes. I also built the frontend UI for interacting with the analysis results.
 
 ---
 
-### Orion Deep Agent — Observability & Analysis *(91 commits)*
+### The Orion Platform Core
 
-An observability and deep-analysis agent powered by LangGraph.
-
-- Designed and implemented **ERCA (Enterprise Root Cause Analysis)** agent using **LangGraph StateGraph** with 6 interconnected nodes
-- Built the **critic agent** node — adversarial deep-agent pass for analysis validation
-- Implemented **self-consistency node** — N-run majority voting for reliable outputs
-- Created **safety checks** node with deterministic guardrails
-- Integrated **LiteLLM** provider with async PostgreSQL checkpointing
-- Revamped the full **ERCA frontend UI**
+The foundational layer of the Orion ecosystem. I work on the **extension kernel** — the system that lets customer-specific logic and third-party tools plug into the platform as containerized extensions deployed via Helm. I built the **Business Rule Management** integration that lets agents read, evaluate, and simulate business rules from configurable rule groups. I authored the **MCP SDK 2.x migration**, rewiring the platform's tool-server infrastructure to the latest Model Context Protocol. I designed and maintain the **end-to-end journey testing** framework — an automated system that stands up the full Orion stack, runs named user journeys through it, and validates outcomes across services. I also own the platform's merge processes, upgrade documentation, and release engineering workflows.
 
 ---
 
-### Orion Agent Hive v2 — Multi-Agent Orchestration *(54 commits)*
+### An Agent Registry and Lifecycle System
 
-The next-gen multi-agent orchestration platform with a visual composer.
-
-- Built the **Visual Agent Composer** using ReactFlow — orchestrator + subagent cards with MCP integration
-- Implemented **per-agent graph visualization** with live topology from `/graph?xray=1`
-- Created **Agent Test/Chat Surface** with SSE streaming, HITL interrupt/resume, and cancel flows
-- Developed **Runs Monitor & Run Detail** — cross-thread run list with live SSE re-join
-- Built **Threads List & Checkpoint Time-Travel** — searchable thread list with read-only checkpoint inspection
-- Delivered **Store browser**, **Schedules/Crons**, and **Cost & Usage** modules
+Built the central service that manages agent identities, configurations, and deployments across the platform. It handles agent registration, versioning, and runtime configuration — including a **config-driven fallback system** that lets agents operate in mock mode with full production parity for testing and demos. I developed the production deployment stack with Docker Compose, built the CRIB (agent sandbox) demo infrastructure, and maintained schema-driven configuration enhancements across releases.
 
 ---
 
-### Orion Voice Interaction Demo *(27 commits)*
+### A Real-Time Voice AI Interface
 
-Real-time voice interaction system with AI agent integration.
-
-- Ported the voice client from **vanilla TypeScript to React**
-- Integrated **LiveKit** for real-time audio via Docker Compose profiles
-- Added **Gemini's full 30-voice set** with latency optimization
-- Implemented **AI3X brand mark** with animated nebula background
-- Built **verify-voice** diagnostic tool for debugging audio pipeline layers
-- Integrated with **Agent Hive** and built the **Orion persona prompt**
+Built a real-time voice interaction system that connects human speech to Orion agents. I ported the client from vanilla TypeScript to **React**, integrated **LiveKit** for low-latency audio streaming, and added **Gemini's full 30-voice set** with provider-level latency tuning. The system connects to the Agent Hive so voice conversations are backed by the same agent workflows as the rest of the platform. I built a **diagnostic tool** that traces audio through every layer of the pipeline to pinpoint where silence originates, and designed the UI with the AI3X brand identity including an animated nebula background and the Orion persona prompt.
 
 ---
 
-### Other Contributions
+### Vision RAG and Document Intelligence
 
-| Project | What I Did | Commits |
-|---------|-----------|:-------:|
-| **Vision RAG** | Built the vision RAG engine — ingestion, retrieval, and agent over visually rich documents | 2 |
-| **Disney MCP** | Implemented 5 mock MCP servers, synthetic estate, triage agent config, and E2E tests | 7 |
-| **HNB LOS Data Seeder** | Created schema and finalized datasets for loan origination system | 4 |
-| **Loan Process Simulation** | Built loan process simulation workflows | 2 |
+Built a **vision-based RAG engine** for understanding visually rich documents — PDFs with complex layouts, tables, and figures that traditional text-based RAG misses. The system handles ingestion, multimodal retrieval, and runs an agent over the extracted content to answer questions grounded in what the document actually shows.
 
 ---
 
-## Contribution Summary
+### Enterprise MCP Tool Servers
 
-<div align="center">
-
-| Metric | Count |
-|--------|:-----:|
-| **Total Contributions (2026)** | 1,251 |
-| **Commits Across AI3X Repos** | 1,100+ |
-| **Repositories Contributed To** | 9 |
-| **Pull Requests** | Multiple cross-repo |
-
-</div>
+Implemented mock MCP servers for enterprise scenarios — including a **5-server synthetic estate management** system with a triage agent, E2E test harness, and integration test scaffolds. These serve as both demonstration environments for sales and functional test infrastructure for the platform.
 
 ---
 
@@ -141,7 +93,7 @@ Real-time voice interaction system with AI agent integration.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 
-**AI / ML / Agents**
+**AI / Agents**
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -161,24 +113,23 @@ Real-time voice interaction system with AI agent integration.
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![LiveKit](https://img.shields.io/badge/LiveKit-000000?style=for-the-badge&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
 ---
 
-## Personal Projects & Open Source
+## Side Projects & Open Source
 
-| Project | Description | Role |
-|---------|-------------|------|
-| [agent_protocol](https://github.com/Sabesonk/agent_protocol) | Standardized protocol for AI agent communication | Owner |
-| [demo-video-studio](https://github.com/Sabesonk/demo-video-studio) | Generate product demo videos from codebase | Owner |
-| [test-vision-rag](https://github.com/Sabesonk/test-vision-rag) | Vision-based RAG for document understanding | Owner |
-| [doc-agent](https://github.com/Sabesonk/doc-agent) | AI-powered documentation agent | Owner |
-| [cognee](https://github.com/Sabesonk/cognee) | Knowledge engine for AI agent memory | Contributor |
-| [langextract](https://github.com/Sabesonk/langextract) | Structured info extraction from text using LLMs | Contributor |
-| [pke](https://github.com/Sabesonk/pke) | Python keyphrase extraction module | Contributor |
+| Project | Description |
+|---------|-------------|
+| [agent_protocol](https://github.com/Sabesonk/agent_protocol) | A standardized protocol for AI agent communication |
+| [demo-video-studio](https://github.com/Sabesonk/demo-video-studio) | Generate product demo videos directly from a codebase |
+| [test-vision-rag](https://github.com/Sabesonk/test-vision-rag) | Vision-based RAG for document understanding |
+| [doc-agent](https://github.com/Sabesonk/doc-agent) | An AI-powered documentation agent |
+| [cognee](https://github.com/Sabesonk/cognee) | Contributor — knowledge engine for AI agent memory |
+| [langextract](https://github.com/Sabesonk/langextract) | Contributor — structured info extraction from text using LLMs |
+| [pke](https://github.com/Sabesonk/pke) | Contributor — Python keyphrase extraction module |
 
 ---
 
